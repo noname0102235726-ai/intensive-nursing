@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>منصة التمريض المكثف — اتنقلت</title>
+<meta http-equiv="refresh" content="0; url=https://intensive-nursing.nursehub.workers.dev/" />
+<link rel="canonical" href="https://intensive-nursing.nursehub.workers.dev/" />
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; font-family: "Cairo", Tahoma, system-ui, sans-serif;
+         background: linear-gradient(160deg,#7c3aed,#3b0f7a); color: #fff; text-align: center; padding: 24px; }
+  a { color: #fff; font-weight: 800; }
+</style>
+<script>
+  // 1) نقل فوري للنسخة الجديدة
+  location.replace('https://intensive-nursing.nursehub.workers.dev/');
+  // 2) تنضيف أي نسخة قديمة متخزنة على الجهاز
+  try {
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.getRegistrations().then(function (rs) { rs.forEach(function (r) { r.unregister(); }); }).catch(function () {});
+    }
+    if (window.caches) { caches.keys().then(function (ks) { ks.forEach(function (k) { caches.delete(k); }); }).catch(function () {}); }
+  } catch (e) {}
+</script>
+</head>
+<body>
+  <div>
+    <h1>المنصة اتنقلت لمكان جديد</h1>
+    <p>لو الصفحة ما اتنقلتش لوحدها، <a href="https://intensive-nursing.nursehub.workers.dev/">دوس هنا</a>.</p>
+  </div>
+</body>
+</html>
